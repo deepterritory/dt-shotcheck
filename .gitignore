@@ -1,0 +1,10 @@
+*
+!/.gitignore
+!/shotcheck.py
+!/README.md
+!/LICENSE
+!/tests/
+!/tests/test_shotcheck.py
+!/examples/
+!/examples/demo.py
+!/examples/shots.csv
